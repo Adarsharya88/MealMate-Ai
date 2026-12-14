@@ -1,0 +1,10 @@
+{
+  "name": "Smart Meal Planner – What Should I Cook Today?",
+  "description": "A warm, bilingual daily cooking assistant and meal planner helping mothers and families decide what to cook based on ingredients, dietary needs, time, and budget.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
